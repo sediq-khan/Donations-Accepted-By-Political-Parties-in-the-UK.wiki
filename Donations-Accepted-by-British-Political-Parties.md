@@ -17,4 +17,4 @@ I have then published the results to the "Tableau Public" platform, you can find
 
 Here is a screenshot of the assignment
 
-![Assignment Screenshot](assigment_Screenshot.png)
+![](https://github.com/sediq-khan/Donations-Accepted-By-Political-Parties-in-the-UK/blob/main/assigment_Screenshot.png)
