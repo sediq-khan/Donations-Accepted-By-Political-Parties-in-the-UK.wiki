@@ -16,4 +16,5 @@ Following are some of the data cleaning steps I have taken:
 I have then published the results to the "Tableau Public" platform, you can find the assignment from the following link [Tableau Public](https://tabsoft.co/36SkWpc)
 
 Here is a screenshot of the assignment
+
 ![Assignment Screenshot](assigment_Screenshot.png)
