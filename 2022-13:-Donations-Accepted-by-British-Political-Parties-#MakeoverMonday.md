@@ -1,3 +1,5 @@
+**2022/13: Donations Accepted by British Political Parties #MakeoverMonday**
+
 This dataset contained the records of the Donations accepted by the British political parties for their election. As part of my Coursera Tableau course #MakeOverMonday, I explored the data and came up with a few visualizations that would assist the viewer in quickly grasping some of the most important aspects of the data.
 
 I have started with exploring data, cleaning the data, and then importing it into Tableau Desktop and working with the data. Since I am more confident with my Excel skills, therefore, I did the cleaning in Excel before taking it to Tableau.
